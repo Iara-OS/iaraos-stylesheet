@@ -47,7 +47,7 @@ radio {
         }
 
         box-shadow:
-            0 0 0 2px #{'alpha(@accent_color, 0.3)'},
+            0 0 0 2px #{'alpha(@accent_color, 0.45)'},
             outset-highlight(),
             outset-shadow(1);
     }

@@ -69,7 +69,7 @@ button {
             -gtk-icon-shadow: 0 1px 1px $STRAWBERRY_500;
 
             &:focus {
-                outline-color: rgba($STRAWBERRY_300, 0.5);
+                outline-color: rgba($STRAWBERRY_300, 0.65);
             }
         }
 
@@ -127,7 +127,7 @@ button {
                 border-color: #{'@accent_color'};
             }
             color: #{'@selected_fg_color'};
-            outline-color: #{'alpha(@accent_color, 0.3)'};
+            outline-color: #{'alpha(@accent_color, 0.45)'};
             outline-width: rem(2px);
             outline-style: solid;
         }
